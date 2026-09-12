@@ -1,28 +1,5 @@
 # 👋 Hi, I'm Uriel
 
-### Unity Developer • Gameplay & Tools Programmer • Hardware Integration
+Software & Tools Developer with a background in mechatronics engineering. I build tools and systems that turn repetitive or manual processes into clean, maintainable software — thinking in terms of structured logic and long-term reliability rather than quick fixes.
 
-I build tools and gameplay systems that make game development faster and easier to maintain. My background in mechatronics engineering drives how I work: turning repetitive processes into clean, scalable systems.
-
-My main focus is Unity (C#), where I create editor tools, workflow automation, and gameplay architectures.  
-I also work with Godot (GDScript) and explore projects that connect games with embedded hardware like ESP32 and Arduino.
-
----
-
-## 🛠 Tech Stack
-
-| Focus | Technologies |
-|--------|--------------|
-| **Game Development** | Unity · C# · Godot · GDScript |
-| **Tool Development** | Unity Editor Scripting · Custom Inspectors · Editor Windows · ScriptableObjects |
-| **Gameplay Programming** | State Machines · Event-Driven Architecture · Modular Systems |
-| **Interactive Hardware** | ESP32 · Arduino · Sensors · Microcontrollers |
-| **Development** | Git · GitHub · Linux · Java · Python |
-
----
-
-
-## 📫 Let's Connect
-🌐 [urielara.dev](https://urielara.dev)  
-💼 [linkedin.com/in/urielara](https://linkedin.com/in/urielara)  
-🎮 [itch.io](https://urielara.itch.io/)  
+I mainly work with C# and Java, and also use C++ on embedded projects (ESP32, Arduino). I have hands-on experience with Linux (server administration, Nginx/Apache) and SQL. Part of my work is building custom editor tools and gameplay systems for games (Unity, Godot), and I also apply the same approach — turning manual processes into automated, well-structured systems — outside of game contexts.
